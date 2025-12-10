@@ -1,0 +1,52 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.App{
+     /* border: 2px solid green; */
+    margin-top: 20px;
+    margin: 20px;
+    padding-top: 20px;
+    
+}
+
+.ListDiv{
+    /* border: 2px solid green;  */
+    margin-top: 20px;
+    margin: 20px;
+
+   
+}
+.ListDiv ul li .del{
+    position: relative;
+left: 70vh;
+font-size: xx-large;
+font-weight: bolder;
+color: red;
+cursor: pointer;
+
+}
+.ListDiv ul li .edit{
+    position: relative;
+left: 50vh;
+bottom: 4px;
+font-size: small;
+font-weight: 100;
+color:purple;
+cursor: pointer;
+background-color: aqua;
+border-radius: 50px;
+padding: 5px;
+
+
+
+}
+
+.ListDiv ul li{
+    font-size: large;
+font-weight: bolder;
+color: blueviolet;
+ list-style-type:none;
+
+}
